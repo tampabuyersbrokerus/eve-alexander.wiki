@@ -1,4 +1,4 @@
-“Working with a Clearwater Buyer Broker, particularly an Exclusive Buyers Agent Clearwater, ensures buyers receive expert advice, protection, and negotiation leverage. Exclusive representation means your interests take priority throughout the home buying journey.”
+_**“Working with a Clearwater Buyer Broker, particularly an Exclusive Buyers Agent Clearwater, ensures buyers receive expert advice, protection, and negotiation leverage. Exclusive representation means your interests take priority throughout the home buying journey.”**_
 
     
 ![alt](https://t9002187173.p.clickup-attachments.com/t9002187173/93cb4526-da29-41ac-95bd-f0eed67933c7/Screenshot%202026-10-07%20141935.jpg)
@@ -176,7 +176,7 @@ Yes, you can change representation before making an offer. It’s best to clarif
 
  
 
-**5. How do I Know if My Agent is Truly Exclusive? **
+**5. How do I Know if My Agent is Truly Exclusive?**
 
  
 
