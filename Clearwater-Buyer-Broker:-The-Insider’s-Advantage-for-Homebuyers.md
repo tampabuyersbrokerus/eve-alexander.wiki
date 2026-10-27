@@ -34,7 +34,7 @@ Imagine you’re house hunting in Clearwater. You tour a gorgeous home with an a
 
  
 
-Recent data from the National Association of Realtors shows that buyers with dedicated representation save an average of 3% on the final purchase price compared to those using a dual agent. That’s thousands of dollars back in your pocket. Ready to make your Clearwater home search easier and more confident? **Call Now: Tel: (+17272029130)** today to speak with a Clearwater Buyer Broker and get dedicated representation from offer to closing.
+Recent data from the National Association of Realtors shows that buyers with dedicated representation save an average of 3% on the final purchase price compared to those using a dual agent. That’s thousands of dollars back in your pocket. Ready to make your Clearwater home search easier and more confident? **Call Now: (+17272029130)** today to speak with a Clearwater Buyer Broker and get dedicated representation from offer to closing.
 
  
 
