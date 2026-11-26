@@ -55,7 +55,7 @@ From modern condos to sprawling coastal estates, Clearwater offers a variety of 
 
  
 
-**• Townhouses:** A blend of space and convenience, often close to the lively heart of [Clearwater Beach](https://www.tampabuyersbroker.com/clearwater/).
+**• Townhouses:** A blend of space and convenience, often close to the lively heart of [**Clearwater Beach**](https://www.tampabuyersbroker.com/clearwater/).
 
  
 
